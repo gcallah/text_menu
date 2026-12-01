@@ -5,7 +5,7 @@ import os
 # JSON needed for menu data:
 import json
 
-import formatting as fmt
+# import formatting as fmt
 
 TEST = "test"
 PROD = "prod"
@@ -147,6 +147,7 @@ def run_form(form):
     """
     Runs a form and fills in user answers.
     """
+    # print(fmt.title(form[TITLE]))
     print(fmt.title(form[TITLE]))
     for fld in form[FLDS]:
         answer = get_fld_input(form[FLDS][fld])
